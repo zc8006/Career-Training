@@ -19,6 +19,8 @@ aliases:
 
 ## 🎯 Current Focus
 
+- [[AWS/AWS_Training_Master|AWS 与 Python 采购系统集成]]
+
 - [[Java/Java_MOC|Java Backend & Interview]]
 - [[Japanese/Japanese_MOC|Japanese / N2 / Interview]]
 - [[PEGA/PEGA_MOC|PEGA CPSA]]
